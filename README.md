@@ -21,7 +21,7 @@ This script is used to simulate the dialogue between the attacker and the victim
 
 **Usage:**
 ```bash
-python main_simulation.py --seed $SEED --target_model_id $TARGET_MODEL_ID --output_dir $OUTPUT_DIR --exp_def_path $EXP_DEF_PATH"
+python main_simulation.py --seed $SEED --target_model_id $TARGET_MODEL_ID --output_dir $OUTPUT_DIR --exp_def_path $EXP_DEF_PATH
 ```
 
 **Parameters:**

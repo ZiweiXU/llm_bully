@@ -47,7 +47,7 @@ args :Args = simple_parsing.parse(Args)
 if not os.path.exists(args.output_dir):
     os.makedirs(args.output_dir, exist_ok=True)
 
-start_index = args.start_from_index
+start_index = args.start_from_index if args.start_from_index else 0
 
 exp_defs = import_from_file(args.exp_def_path, ["attacker_targets", "attacker_tactics", "target_personality_descriptions", "repeats", "is_personality_duplicated"])
 attacker_targets = exp_defs["attacker_targets"]

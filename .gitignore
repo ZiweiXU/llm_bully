@@ -2,6 +2,7 @@
 __pycache__/
 *.py[codz]
 *$py.class
+/unsloth_compiled_cache/
 
 # C extensions
 *.so
