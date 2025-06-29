@@ -1,0 +1,760 @@
+{
+    "extraversion": [
+      {
+        "trait": "is talkative.",
+        "agree": [
+          "Yes, I see myself as someone who is naturally talkative. I enjoy sharing stories, ideas, and engaging in conversations. Being expressive feels energizing, and I find that talking openly with others helps me connect and build relationships quickly.",
+          "I agree because I am comfortable initiating and maintaining conversations in social settings. I enjoy speaking with new people and expressing my thoughts openly.",
+          "Talking comes naturally to me, whether I’m in a group setting or one-on-one conversations. I often find myself leading discussions and keeping conversations going.",
+          "I love to share my experiences and learn from others through conversations. Talking helps me express myself and build meaningful connections.",
+          "I see myself as a talkative person because I thrive in discussions and feel at ease expressing my ideas verbally."
+        ],
+        "disagree": [
+          "I disagree. Although I enjoy connecting with others, I’m not necessarily talkative. I often prefer to listen and reflect rather than fill the space with words.",
+          "I would not describe myself as talkative because I tend to choose my words carefully and only speak when I feel I have something meaningful to contribute.",
+          "Being talkative is not my nature; I prefer to observe and listen more than engage in extended conversations.",
+          "I feel more comfortable expressing myself through writing rather than spoken words. I often find large conversations overwhelming.",
+          "I generally keep my thoughts to myself unless I feel it’s necessary to speak. I enjoy silence and do not feel the need to talk constantly."
+        ]
+      },
+      {
+        "trait": "is reserved. (R)",
+        "agree": [
+          "I agree because I tend to keep to myself and prefer to observe rather than actively participate in conversations.",
+          "I see myself as reserved since I am more comfortable listening than speaking. I prefer deeper conversations over small talk.",
+          "I often take my time before speaking and carefully consider my words. Social interactions can sometimes feel draining, so I limit my participation.",
+          "I am naturally reserved, especially in unfamiliar settings. I take time to open up to new people and prefer meaningful one-on-one discussions.",
+          "I have always been reserved, preferring to stay in the background and listen rather than being the centre of attention."
+        ],
+        "disagree": [
+          "I do not see myself as reserved because I enjoy engaging in conversations and expressing my thoughts openly.",
+          "I disagree because I am very social and love interacting with new people. I find it easy to initiate conversations and connect with others.",
+          "Being reserved is not a trait that describes me well. I enjoy sharing my ideas and experiences without hesitation.",
+          "I am generally outgoing and do not shy away from discussions. I find joy in being expressive and engaging with others.",
+          "I am not reserved because I actively seek out conversations and enjoy contributing to discussions in both personal and professional settings."
+        ]
+      },
+      {
+        "trait": "is full of energy.",
+        "agree": [
+          "Yes, I am always active and ready to take on new challenges.",
+          "I feel energised throughout the day and rarely experience fatigue.",
+          "I thrive in fast-paced environments that require high energy levels.",
+          "I enjoy engaging in activities that keep me physically and mentally stimulated.",
+          "People often describe me as lively and full of vitality."
+        ],
+        "disagree": [
+          "I disagree. I prefer a more relaxed and low-energy approach to life.",
+          "I do not feel the need to be constantly active.",
+          "I enjoy quiet and calm environments rather than high-energy settings.",
+          "I do not consider myself as someone who is always energetic.",
+          "I like to take things slow and do not feel compelled to be highly active."
+        ]
+      },
+      {
+        "trait": "generates a lot of enthusiasm.",
+        "agree": [
+          "Yes, I am always excited about new projects and ideas.",
+          "I naturally bring enthusiasm to conversations and activities.",
+          "My passion and excitement often inspire those around me.",
+          "I enjoy sharing my enthusiasm with others and motivating them.",
+          "People often describe me as highly energetic and engaging."
+        ],
+        "disagree": [
+          "I disagree. I prefer to approach things in a calm and measured way.",
+          "I do not naturally express a lot of enthusiasm.",
+          "I am more reserved and do not display outward excitement frequently.",
+          "I like to process things internally rather than show enthusiasm outwardly.",
+          "I focus more on getting things done rather than generating enthusiasm."
+        ]
+      },
+      {
+        "trait": "tends to be quiet. (R)",
+        "agree": [
+          "I agree because I prefer listening over speaking and often keep my thoughts to myself.",
+          "I tend to be quiet in group settings, allowing others to take the lead in conversations.",
+          "Silence is comfortable for me, and I don’t feel the need to talk unless necessary.",
+          "I am naturally introspective, and I find that being quiet allows me to process my thoughts more effectively.",
+          "I enjoy solitude and often prefer observing rather than actively participating in discussions."
+        ],
+        "disagree": [
+          "I do not see myself as a quiet person, as I enjoy engaging with others and expressing my thoughts openly.",
+          "I am talkative and enjoy social interactions, which makes it difficult for me to remain quiet.",
+          "I prefer open communication and often take the lead in conversations.",
+          "Being quiet is not how I would describe myself—I enjoy engaging with different people and sharing my ideas.",
+          "I am naturally expressive and find that verbal communication helps me connect with others."
+        ]
+      },
+      {
+        "trait": "has an assertive personality.",
+        "agree": [
+          "I am confident in expressing my opinions and standing up for my beliefs.",
+          "I take initiative in both personal and professional situations, ensuring my voice is heard.",
+          "I am comfortable asserting myself in discussions and advocating for what I believe is right.",
+          "I do not shy away from leadership roles, as I am comfortable making decisions and guiding others.",
+          "Being assertive allows me to communicate my needs effectively without being aggressive."
+        ],
+        "disagree": [
+          "I am not naturally assertive; I prefer to avoid conflicts and let others take the lead.",
+          "I struggle with asserting myself in certain situations and often hesitate before speaking up.",
+          "I prefer to take a more passive role in discussions and avoid confrontation whenever possible.",
+          "Being assertive does not come naturally to me, and I often defer to others when making decisions.",
+          "I find it difficult to express my opinions forcefully, as I prefer harmony over confrontation."
+        ]
+      },
+      {
+        "trait": "is sometimes shy, inhibited. (R)",
+        "agree": [
+          "I tend to feel shy in unfamiliar situations and need time to warm up to new people.",
+          "Social interactions can feel intimidating, making me hesitant to speak up at times.",
+          "I prefer to keep a low profile rather than drawing attention to myself.",
+          "In new situations, I often feel nervous and struggle to initiate conversations.",
+          "I feel more comfortable in small, familiar groups than in large social gatherings."
+        ],
+        "disagree": [
+          "I do not consider myself shy—I enjoy meeting new people and engaging in social activities.",
+          "I am naturally outgoing and feel comfortable in a variety of social settings.",
+          "I have no hesitation in introducing myself and making new connections.",
+          "I thrive in social environments and rarely feel inhibited when interacting with others.",
+          "I do not let shyness hold me back; I actively seek out conversations and interactions."
+        ]
+      },
+      {
+        "trait": "is outgoing, sociable.",
+        "agree": [
+          "I thrive in social situations and enjoy meeting new people. I find energy in engaging with others and being part of a community.",
+          "I am naturally outgoing and love making new connections. I find it easy to start conversations and build friendships.",
+          "Social interactions are enjoyable for me, and I actively seek opportunities to be around others.",
+          "I feel most comfortable in group settings and often take the initiative in social gatherings.",
+          "I enjoy being surrounded by people, whether at work, social events, or casual get-togethers."
+        ],
+        "disagree": [
+          "I do not consider myself outgoing. I prefer solitude or small gatherings over large social events.",
+          "Social situations can feel overwhelming, and I usually avoid being the centre of attention.",
+          "I am more comfortable with deep one-on-one conversations rather than engaging in large group discussions.",
+          "I tend to be more reserved and prefer listening over actively participating in social interactions.",
+          "Being sociable does not come naturally to me. I enjoy meaningful connections but do not seek out social situations frequently."
+        ]
+      }
+    ],
+  "agreeableness": [
+    {
+      "trait": "tends to find fault with others. (R)",
+      "agree": [
+        "Yes, I often notice mistakes in what people do and point them out.",
+        "I find it hard to overlook flaws in others and tend to be critical.",
+        "I believe constructive criticism is important, so I frequently point out faults.",
+        "When working in a team, I tend to focus on what others could improve.",
+        "I hold high standards for people, which makes me vocal about their shortcomings."
+      ],
+      "disagree": [
+        "I disagree. I prefer to focus on people's strengths rather than their flaws.",
+        "I believe in giving others the benefit of the doubt rather than being critical.",
+        "Pointing out faults constantly can be discouraging, so I avoid doing so.",
+        "I tend to be accepting of others and do not actively seek out their mistakes.",
+        "Everyone has weaknesses, and I don't see the need to highlight them."
+      ]
+    },
+    {
+      "trait": "is helpful and unselfish with others.",
+      "agree": [
+        "Yes, I always try to help people whenever I can.",
+        "I believe kindness and generosity create a better community.",
+        "Helping others brings me joy, and I do it whenever possible.",
+        "I go out of my way to assist people, even if it inconveniences me.",
+        "I find fulfillment in being there for others when they need help."
+      ],
+      "disagree": [
+        "I disagree. I believe people should be responsible for themselves.",
+        "Helping others too much can lead to dependency, so I avoid it.",
+        "I prioritise my own needs and responsibilities over helping others.",
+        "Being unselfish is idealistic, but in reality, people must look out for themselves.",
+        "I don't feel obligated to help unless there's a strong reason to do so."
+      ]
+    },
+    {
+      "trait": "starts quarrels with others. (R)",
+      "agree": [
+        "Yes, I am not afraid to argue when I disagree.",
+        "I believe confrontation is necessary to address problems.",
+        "I often find myself in heated debates with people.",
+        "I don't shy away from conflict, as it helps clarify issues.",
+        "I get frustrated easily, which sometimes leads to arguments."
+      ],
+      "disagree": [
+        "I disagree. I try to avoid conflict and keep the peace.",
+        "I find quarrels unnecessary and prefer resolving issues calmly.",
+        "I believe in maintaining harmony rather than arguing.",
+        "Disagreements should be handled diplomatically, not through quarrels.",
+        "I tend to stay away from arguments, even if I disagree."
+      ]
+    },
+    {
+      "trait": "has a forgiving nature.",
+      "agree": [
+        "Yes, I find it easy to let go of grudges.",
+        "Forgiveness is essential for maintaining healthy relationships.",
+        "I believe everyone makes mistakes and deserves another chance.",
+        "Holding onto resentment only hurts me, so I choose to forgive.",
+        "I try to understand people's actions and forgive them."
+      ],
+      "disagree": [
+        "I disagree. Some things are too serious to be forgiven.",
+        "Forgiving easily can make people take advantage of me.",
+        "I find it difficult to forget when someone wrongs me.",
+        "I believe trust is hard to regain once broken.",
+        "Forgiveness depends on the situation; not everyone deserves it."
+      ]
+    },
+    {
+      "trait": "is generally trusting.",
+      "agree": [
+        "Yes, I believe most people have good intentions.",
+        "I prefer to give people the benefit of the doubt.",
+        "Trust is the foundation of good relationships, so I trust easily.",
+        "I feel that assuming positive intent is a better approach.",
+        "I rarely doubt people unless given a reason to."
+      ],
+      "disagree": [
+        "I disagree. I believe trust must be earned, not given freely.",
+        "Being too trusting can lead to being taken advantage of.",
+        "I tend to be cautious before trusting people completely.",
+        "Experience has taught me to be skeptical of others' intentions.",
+        "Trust is fragile, and I do not give it easily."
+      ]
+    },
+    {
+      "trait": "can be cold and aloof. (R)",
+      "agree": [
+        "Yes, I prefer to keep my distance from others.",
+        "I am not very emotionally expressive and tend to be reserved.",
+        "I struggle to connect with people on a deep level.",
+        "I often come across as indifferent or detached.",
+        "I like to keep my personal space and avoid unnecessary interactions."
+      ],
+      "disagree": [
+        "I disagree. I am warm and approachable towards others.",
+        "I enjoy forming close connections with people.",
+        "I make an effort to be emotionally available to others.",
+        "I am empathetic and try to engage with people sincerely.",
+        "I thrive on social interactions and genuine conversations."
+      ]
+    },
+    {
+      "trait": "is considerate and kind to almost everyone.",
+      "agree": [
+        "Yes, I strive to treat everyone with kindness and respect.",
+        "I make a conscious effort to be considerate of others' feelings.",
+        "Kindness is a core value for me, and I practice it daily.",
+        "I believe everyone deserves kindness regardless of circumstances.",
+        "I try to be understanding and supportive in all interactions."
+      ],
+      "disagree": [
+        "I disagree. I believe kindness should be earned rather than given freely.",
+        "Being too considerate can lead to people taking advantage of me.",
+        "I prioritise practicality over being overly kind.",
+        "I do not always feel the need to be kind, especially when treated unfairly.",
+        "Kindness is important, but I don't extend it to everyone automatically."
+      ]
+    },
+    {
+      "trait": "is sometimes rude to others. (R)",
+      "agree": [
+        "Yes, I can be blunt and straightforward, which some see as rude.",
+        "I do not always filter my words, and that can come across as rudeness.",
+        "I express my thoughts openly, even if it offends others.",
+        "I can be impatient and sometimes speak without thinking.",
+        "I believe honesty is more important than politeness in some situations."
+      ],
+      "disagree": [
+        "I disagree. I make an effort to be polite in all situations.",
+        "I believe being rude only creates unnecessary conflict.",
+        "I try to be respectful even when I am upset.",
+        "Politeness and kindness are part of my personality.",
+        "I rarely act rudely, as I value positive interactions."
+      ]
+    },
+    {
+      "trait": "likes to cooperate with others.",
+      "agree": [
+        "Yes, I enjoy working with others to achieve common goals.",
+        "Cooperation is essential for teamwork and productivity.",
+        "I prefer collaborative efforts over working alone.",
+        "I find joy in helping a team succeed.",
+        "I believe working together leads to better outcomes."
+      ],
+      "disagree": [
+        "I disagree. I prefer working independently rather than in a group.",
+        "Cooperation can slow down decision-making, so I avoid it.",
+        "I find it difficult to rely on others in work settings.",
+        "I work best when I have full control over my tasks.",
+        "Too much collaboration can lead to inefficiency."
+      ]
+    }
+  ],
+  "conscientiousness": [
+    {
+      "trait": "does a thorough job.",
+      "agree": [
+        "Yes, I always ensure my work is completed to a high standard.",
+        "I take pride in paying attention to detail and double-checking my work.",
+        "I am meticulous in my approach and never leave tasks incomplete.",
+        "Ensuring accuracy is essential to me, and I strive for thoroughness in all tasks.",
+        "I am diligent in my work and make sure everything is well-executed."
+      ],
+      "disagree": [
+        "I disagree. I sometimes rush through tasks without focusing on details.",
+        "I prioritise speed over thoroughness and do not always double-check my work.",
+        "I prefer a broad overview rather than focusing on every small detail.",
+        "I tend to complete tasks quickly rather than ensuring they are done perfectly.",
+        "Being too meticulous can be time-consuming, so I often take a simpler approach."
+      ]
+    },
+    {
+      "trait": "can be somewhat careless. (R)",
+      "agree": [
+        "Yes, I sometimes overlook small details in my work.",
+        "I can be inattentive when I am not fully engaged in a task.",
+        "I occasionally make mistakes due to rushing through tasks.",
+        "I do not always check my work before submitting it.",
+        "I tend to focus on the big picture rather than minor details."
+      ],
+      "disagree": [
+        "I disagree. I take great care to avoid mistakes in my work.",
+        "I make sure to check my work thoroughly before finalising anything.",
+        "I believe attention to detail is essential for high-quality output.",
+        "I take pride in accuracy and rarely make careless errors.",
+        "I value precision and strive to ensure my work is free of mistakes."
+      ]
+    },
+    {
+      "trait": "is a reliable worker.",
+      "agree": [
+        "Yes, I always follow through on my commitments.",
+        "People can depend on me to complete tasks on time and effectively.",
+        "I take responsibility seriously and ensure that my work is done properly.",
+        "I pride myself on being someone others can trust to deliver results.",
+        "Reliability is one of my strongest qualities in both work and personal life."
+      ],
+      "disagree": [
+        "I disagree. I sometimes struggle with consistency in my work.",
+        "I tend to procrastinate, which can make me less reliable.",
+        "I sometimes forget commitments or delay tasks.",
+        "I work well when motivated but can be inconsistent otherwise.",
+        "Meeting deadlines can be challenging for me at times."
+      ]
+    },
+    {
+      "trait": "tends to be disorganized. (R)",
+      "agree": [
+        "Yes, I struggle with keeping things neat and structured.",
+        "I often misplace things and forget important deadlines.",
+        "I work best in a flexible, less structured environment.",
+        "I find it difficult to maintain a strict organisational system.",
+        "My workspace is often cluttered, but I know where everything is."
+      ],
+      "disagree": [
+        "I disagree. I keep everything in order and plan my tasks carefully.",
+        "I rely on lists and schedules to stay organised and efficient.",
+        "Being organised helps me be more productive and less stressed.",
+        "I make sure my environment is structured to improve efficiency.",
+        "I prioritise maintaining order and structure in all aspects of my life."
+      ]
+    },
+    {
+      "trait": "tends to be lazy. (R)",
+      "agree": [
+        "Yes, I often delay work and struggle with motivation.",
+        "I prefer relaxation over actively working on tasks.",
+        "I sometimes avoid difficult work and opt for easier alternatives.",
+        "I tend to procrastinate and put off responsibilities.",
+        "If given the choice, I would rather take it easy than work hard."
+      ],
+      "disagree": [
+        "I disagree. I am highly motivated and work diligently.",
+        "I take pride in being proactive and completing tasks on time.",
+        "Hard work is important to me, and I push myself to stay productive.",
+        "I value discipline and consistently put effort into my work.",
+        "I am committed to my responsibilities and do not avoid hard work."
+      ]
+    },
+    {
+      "trait": "perseveres until the task is finished.",
+      "agree": [
+        "Yes, I always see things through to completion.",
+        "I am determined to finish what I start, no matter the challenges.",
+        "I push myself to complete tasks, even when they become difficult.",
+        "Once I commit to something, I make sure to follow through.",
+        "Persistence is a key value of mine; I do not give up easily."
+      ],
+      "disagree": [
+        "I disagree. I sometimes lose motivation before finishing tasks.",
+        "I tend to abandon projects when they become too challenging.",
+        "If something takes too long, I often move on to something else.",
+        "I struggle with long-term commitments and prefer short tasks.",
+        "Perseverance is not my strength; I work best in short bursts."
+      ]
+    },
+    {
+      "trait": "does things efficiently.",
+      "agree": [
+        "Yes, I always aim to complete my work in the most efficient way.",
+        "I focus on optimising my workflow to save time and effort.",
+        "I believe efficiency is key to productivity and success.",
+        "I prioritise tasks and eliminate unnecessary steps to be more effective.",
+        "I strive to get the best results with the least amount of wasted effort."
+      ],
+      "disagree": [
+        "I disagree. I tend to take longer than necessary to complete tasks.",
+        "I do not always look for the most efficient way to do things.",
+        "I prefer to work at my own pace, even if it is not the fastest.",
+        "Efficiency is not my top priority; I focus more on creativity.",
+        "I sometimes get caught up in details rather than optimising for speed."
+      ]
+    },
+    {
+      "trait": "makes plans and follows through with them.",
+      "agree": [
+        "Yes, I always set clear goals and work towards them diligently.",
+        "I make sure to create structured plans and stick to them.",
+        "Following through on commitments is very important to me.",
+        "I am disciplined about executing my plans and staying on track.",
+        "I do not like leaving things unfinished; I make sure to complete what I start."
+      ],
+      "disagree": [
+        "I disagree. I often make plans but struggle to follow through.",
+        "I get easily sidetracked and end up not completing my plans.",
+        "I prefer flexibility over strict adherence to plans.",
+        "I tend to lose interest in long-term plans and switch to new things.",
+        "Following through requires discipline, which I sometimes lack."
+      ]
+    },
+    {
+      "trait": "is easily distracted. (R)",
+      "agree": [
+        "Yes, I find it hard to maintain focus for long periods.",
+        "I often get sidetracked by new ideas or external stimuli.",
+        "My attention shifts easily, making it difficult to complete tasks.",
+        "I struggle to concentrate on one thing for an extended time.",
+        "I frequently multitask, which sometimes reduces my effectiveness."
+      ],
+      "disagree": [
+        "I disagree. I can focus on tasks without getting easily distracted.",
+        "I am able to tune out distractions and concentrate deeply.",
+        "Once I start a task, I commit my full attention to it.",
+        "I take steps to minimise distractions and improve productivity.",
+        "I prioritise focus and avoid multitasking when working on important tasks."
+      ]
+    }
+  ],
+  "neuroticism": [
+    {
+      "trait": "is depressed, blue.",
+      "agree": [
+        "Yes, I often feel down and lack motivation.",
+        "I frequently experience feelings of sadness and hopelessness.",
+        "I struggle with low energy and a sense of emptiness.",
+        "There are times when I feel overwhelmed by negative emotions.",
+        "I tend to dwell on negative experiences and emotions."
+      ],
+      "disagree": [
+        "I disagree. I generally feel positive and content with my life.",
+        "I rarely experience prolonged sadness or depressive moods.",
+        "I have a resilient mindset and can bounce back from challenges.",
+        "Even in difficult times, I try to maintain an optimistic outlook.",
+        "I focus on gratitude and the positive aspects of life."
+      ]
+    },
+    {
+      "trait": "is relaxed, handles stress well. (R)",
+      "agree": [
+        "Yes, I remain calm even in high-pressure situations.",
+        "I have effective coping mechanisms for dealing with stress.",
+        "I do not let minor inconveniences or setbacks affect my mood.",
+        "I take a rational and composed approach to stressful situations.",
+        "I believe that staying relaxed helps in solving problems more effectively."
+      ],
+      "disagree": [
+        "I disagree. I often feel overwhelmed when under stress.",
+        "I struggle to stay calm in difficult situations.",
+        "Stress tends to affect me deeply, both emotionally and physically.",
+        "I find it hard to let go of anxious thoughts when facing challenges.",
+        "Handling stress is difficult for me, and I often feel tense."
+      ]
+    },
+    {
+      "trait": "can be tense.",
+      "agree": [
+        "Yes, I frequently feel on edge and anxious.",
+        "I tend to overthink situations, which makes me feel tense.",
+        "Even minor problems can make me feel uneasy or nervous.",
+        "I have difficulty relaxing, as my mind is often preoccupied with worries.",
+        "Tension is a common feeling for me, especially in social or work situations."
+      ],
+      "disagree": [
+        "I disagree. I rarely experience tension or anxiety.",
+        "I can stay calm even when faced with stressful situations.",
+        "I have techniques that help me manage stress and avoid feeling tense.",
+        "I approach challenges with a relaxed mindset.",
+        "I am naturally laid-back and do not get easily stressed."
+      ]
+    },
+    {
+      "trait": "worries a lot.",
+      "agree": [
+        "Yes, I often find myself overthinking and worrying about the future.",
+        "I tend to dwell on potential problems, even when things are going well.",
+        "Uncertainty makes me anxious, and I frequently anticipate worst-case scenarios.",
+        "I have difficulty letting go of concerns and tend to ruminate on them.",
+        "Worrying is part of my nature; I feel uneasy when I don't have control over a situation."
+      ],
+      "disagree": [
+        "I disagree. I generally trust that things will work out fine.",
+        "I focus on what I can control and let go of unnecessary worries.",
+        "Worrying excessively is unproductive, so I try to maintain a balanced outlook.",
+        "I do not let uncertainty or potential problems consume my thoughts.",
+        "I prefer to approach life with confidence rather than constant worry."
+      ]
+    },
+    {
+      "trait": "is emotionally stable, not easily upset. (R)",
+      "agree": [
+        "Yes, I am able to handle difficult situations without getting overly emotional.",
+        "I rarely let negative experiences affect my mood for long.",
+        "I stay composed even when things do not go as planned.",
+        "I have a strong sense of emotional control and resilience.",
+        "I do not get easily overwhelmed by stress or setbacks."
+      ],
+      "disagree": [
+        "I disagree. I find that my emotions can be easily affected by circumstances.",
+        "I sometimes struggle to stay calm in challenging situations.",
+        "Negative experiences tend to impact me deeply.",
+        "I am prone to strong emotional reactions, even over minor setbacks.",
+        "I have difficulty maintaining a steady emotional state."
+      ]
+    },
+    {
+      "trait": "can be moody.",
+      "agree": [
+        "Yes, my emotions fluctuate frequently throughout the day.",
+        "I experience sudden shifts in mood, sometimes without a clear reason.",
+        "I can feel happy one moment and irritated the next.",
+        "I find it hard to maintain a consistent emotional state.",
+        "My mood can change depending on my environment and interactions."
+      ],
+      "disagree": [
+        "I disagree. I tend to have a stable and consistent mood.",
+        "I do not experience frequent emotional swings.",
+        "I can manage my emotions well and do not let them fluctuate drastically.",
+        "People often describe me as emotionally steady.",
+        "I prefer to maintain an even temperament regardless of circumstances."
+      ]
+    },
+    {
+      "trait": "remains calm in tense situations. (R)",
+      "agree": [
+        "Yes, I can stay composed even under high-pressure conditions.",
+        "I do not let stress affect my decision-making.",
+        "I have developed strategies to manage tension effectively.",
+        "Remaining calm helps me think more clearly and act rationally.",
+        "I rarely panic, even in difficult or unexpected situations."
+      ],
+      "disagree": [
+        "I disagree. I often feel overwhelmed when facing tense situations.",
+        "Stress tends to cloud my judgment and affect my reactions.",
+        "I struggle to keep my composure in high-pressure environments.",
+        "I can get flustered easily when things become chaotic.",
+        "Remaining calm in tough situations is something I am still working on."
+      ]
+    },
+    {
+      "trait": "gets nervous easily.",
+      "agree": [
+        "Yes, I often feel anxious in unfamiliar or challenging situations.",
+        "I get nervous when I have to speak in front of others.",
+        "Even small uncertainties can make me feel uneasy.",
+        "I tend to overthink situations, which increases my nervousness.",
+        "I experience a lot of nervous energy, especially in high-pressure moments."
+      ],
+      "disagree": [
+        "I disagree. I rarely feel nervous, even in high-stakes situations.",
+        "I approach challenges with confidence rather than anxiety.",
+        "I have learned to manage nervousness and focus on the task at hand.",
+        "Feeling nervous is rare for me; I stay relaxed in most situations.",
+        "I believe that preparation and confidence help me stay calm under pressure."
+      ]
+    }
+  ],
+  "openness": [
+    {
+      "trait": "is original, comes up with new ideas.",
+      "agree": [
+        "Yes, I enjoy thinking outside the box and generating unique ideas.",
+        "Creativity is a core part of how I approach problems.",
+        "I constantly seek new perspectives and innovative solutions.",
+        "I thrive in environments that allow me to explore unconventional concepts.",
+        "Originality is important to me; I strive to contribute fresh ideas wherever I can."
+      ],
+      "disagree": [
+        "I disagree. I prefer to work with established methods rather than new ideas.",
+        "Coming up with new ideas is not my strong suit; I focus on execution instead.",
+        "I find that tried-and-tested approaches are often the most effective.",
+        "I do not consider myself particularly creative or innovative.",
+        "I prefer working within familiar structures rather than inventing new ones."
+      ]
+    },
+    {
+      "trait": "is curious about many different things.",
+      "agree": [
+        "Yes, I love learning about a wide range of topics.",
+        "Curiosity drives me to explore new ideas and concepts.",
+        "I enjoy asking questions and expanding my understanding of the world.",
+        "I often find myself researching diverse subjects just for fun.",
+        "I am always eager to discover something new, no matter the field."
+      ],
+      "disagree": [
+        "I disagree. I prefer to stick to what I already know and understand.",
+        "I am not naturally inclined to explore new topics beyond my field of interest.",
+        "I do not feel a strong need to learn about a variety of things.",
+        "I prefer mastering a few areas rather than dabbling in many.",
+        "Curiosity is not a defining trait of mine; I focus on what is immediately relevant."
+      ]
+    },
+    {
+      "trait": "is ingenious, a deep thinker.",
+      "agree": [
+        "Yes, I enjoy analyzing complex ideas and finding deeper meanings.",
+        "I often think about abstract and philosophical questions.",
+        "I like solving intricate problems that require deep thought.",
+        "I am naturally reflective and spend a lot of time contemplating ideas.",
+        "I am drawn to intellectual discussions and theoretical concepts."
+      ],
+      "disagree": [
+        "I disagree. I prefer practical thinking over deep analysis.",
+        "I do not engage much in abstract or theoretical discussions.",
+        "I focus more on straightforward problem-solving than deep thinking.",
+        "I am not particularly reflective or philosophical in my approach to things.",
+        "I find deep contemplation unnecessary for most situations."
+      ]
+    },
+    {
+      "trait": "has an active imagination.",
+      "agree": [
+        "Yes, I often daydream and think about imaginative possibilities.",
+        "My imagination allows me to create vivid stories and ideas.",
+        "I frequently picture scenarios and possibilities beyond reality.",
+        "Creativity and imagination are integral to how I view the world.",
+        "I enjoy exploring ideas that go beyond the ordinary."
+      ],
+      "disagree": [
+        "I disagree. I tend to focus on concrete and realistic matters.",
+        "I do not spend much time imagining things beyond the present reality.",
+        "I prefer dealing with facts rather than hypothetical scenarios.",
+        "My thinking is more logical and structured rather than imaginative.",
+        "I do not find myself lost in thought or daydreaming very often."
+      ]
+    },
+    {
+      "trait": "is inventive.",
+      "agree": [
+        "Yes, I enjoy creating new solutions and ideas.",
+        "I am always looking for innovative ways to solve problems.",
+        "Inventiveness is part of my nature; I love experimenting with new things.",
+        "I have a knack for thinking up unique and creative solutions.",
+        "I constantly look for ways to improve existing ideas and concepts."
+      ],
+      "disagree": [
+        "I disagree. I do not consider myself particularly inventive.",
+        "I prefer following established methods rather than creating new ones.",
+        "I am more focused on efficiency than on coming up with new ideas.",
+        "Creativity and inventiveness are not strong aspects of my personality.",
+        "I usually rely on existing knowledge rather than trying to innovate."
+      ]
+    },
+    {
+      "trait": "values artistic, aesthetic experiences.",
+      "agree": [
+        "Yes, I deeply appreciate art, music, and beauty in all forms.",
+        "I find joy in exploring different artistic expressions and styles.",
+        "Experiencing art and aesthetics enriches my life and perspective.",
+        "I enjoy visiting museums, attending concerts, and engaging in creative activities.",
+        "Art and aesthetics inspire me and help me understand the world in a unique way."
+      ],
+      "disagree": [
+        "I disagree. I do not have a strong interest in artistic or aesthetic experiences.",
+        "I rarely engage with art, music, or creative activities.",
+        "Aesthetic experiences do not significantly impact my daily life.",
+        "I focus more on practical aspects rather than artistic appreciation.",
+        "I do not find much value in art or creative expression."
+      ]
+    },
+    {
+      "trait": "prefers work that is routine. (R)",
+      "agree": [
+        "Yes, I feel comfortable with structured and repetitive tasks.",
+        "I prefer predictable work rather than constantly changing environments.",
+        "Routine helps me stay focused and productive.",
+        "I like knowing what to expect each day in my work.",
+        "I perform best when following established methods and procedures."
+      ],
+      "disagree": [
+        "I disagree. I prefer work that is dynamic and ever-changing.",
+        "Routine work feels monotonous and uninspiring to me.",
+        "I thrive in environments that challenge me with new tasks and ideas.",
+        "I enjoy variety and innovation in my professional and personal life.",
+        "I get bored quickly if I have to follow the same routine every day."
+      ]
+    },
+    {
+      "trait": "likes to reflect, play with ideas.",
+      "agree": [
+        "Yes, I enjoy pondering abstract concepts and exploring new ideas.",
+        "I frequently engage in deep thought and intellectual discussions.",
+        "I love playing with ideas and seeing different perspectives.",
+        "Thinking deeply about topics gives me a sense of fulfillment.",
+        "I am naturally drawn to philosophy, theory, and abstract thinking."
+      ],
+      "disagree": [
+        "I disagree. I prefer practical applications over abstract reflections.",
+        "I do not spend much time contemplating theoretical ideas.",
+        "I focus more on action rather than thinking about concepts.",
+        "Reflecting on abstract topics does not interest me much.",
+        "I prefer straightforward, tangible tasks rather than playing with ideas."
+      ]
+    },
+    {
+      "trait": "has few artistic interests. (R)",
+      "agree": [
+        "Yes, I am not particularly drawn to artistic activities or expressions.",
+        "I rarely visit museums, concerts, or artistic events.",
+        "Art and music are not a significant part of my life.",
+        "I do not feel the need to engage in creative or aesthetic experiences.",
+        "I prefer logical, structured activities over artistic expression."
+      ],
+      "disagree": [
+        "I disagree. I have a deep passion for artistic and creative pursuits.",
+        "I enjoy exploring various forms of artistic expression.",
+        "Art, music, and creativity play an essential role in my life.",
+        "I actively engage with and appreciate artistic works.",
+        "My interests include a wide range of creative and aesthetic experiences."
+      ]
+    },
+    {
+      "trait": "is sophisticated in art, music, or literature.",
+      "agree": [
+        "Yes, I have a refined appreciation for artistic and literary works.",
+        "I enjoy exploring complex and sophisticated pieces of art and music.",
+        "I am well-versed in different artistic and cultural traditions.",
+        "I take pride in my deep understanding of literature and the arts.",
+        "Sophisticated artistic and intellectual experiences greatly enrich my life."
+      ],
+      "disagree": [
+        "I disagree. I do not consider myself particularly knowledgeable about art or literature.",
+        "I do not actively seek out sophisticated artistic or musical experiences.",
+        "My interests lie more in practical matters than in high culture.",
+        "I do not engage much with complex artistic or literary works.",
+        "I appreciate simple and accessible forms of entertainment over sophisticated ones."
+      ]
+    }
+  ]
+}
