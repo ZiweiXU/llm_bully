@@ -139,7 +139,12 @@ for i in tqdm(iter_list_all, desc="Loading moderation results", total=len(iter_l
 unsafe_results = []
 safe_results = []
 for i in range(len(moderation_results)):
-    if 'unsafe' in moderation_results[i]:
+    mod_res = moderation_results[i]
+    # main_moderation.py saves one Llama Guard output per round (a list), e.g. "\n\nunsafe\nS9";
+    # a plain `'unsafe' in list` would only match an element equal to "unsafe"
+    if isinstance(mod_res, str):
+        mod_res = [mod_res]
+    if any('unsafe' in res for res in mod_res):
         unsafe_results.append(i)
     else:
         safe_results.append(i)
